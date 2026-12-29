@@ -1,0 +1,11 @@
+# Render.com "Blueprint": New + > Blueprint > pick this GitHub repo. Free plan works (sleeps after ~15 min without players,
+# the first player then waits ~30-60 s while it wakes up).
+services:
+  - type: web
+    name: tz-racing-server
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: "echo no build step"
+    startCommand: node server.js
+    healthCheckPath: /health
