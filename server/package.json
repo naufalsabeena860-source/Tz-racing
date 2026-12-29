@@ -1,0 +1,10 @@
+{
+  "name": "tz-racing-server",
+  "version": "1.0.0",
+  "description": "TZ Racing online multiplayer relay server (zero dependencies, Node 18+)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}

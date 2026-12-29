@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TZ Racing</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#04060b">
+<style>
+  html,body{margin:0;height:100%;background:#04060b;overflow:hidden;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+  canvas{position:fixed;left:0;top:0;width:100vw;height:100vh;display:block;touch-action:none}
+  #ui{z-index:2}
+  #err{display:none;position:fixed;inset:0;z-index:9;color:#fff;background:#10131c;font:18px/1.5 sans-serif;padding:40px;white-space:pre-wrap}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<canvas id="ui"></canvas>
+<div id="err"></div>
+<!-- core engine -->
+<script src="src/core/math.js"></script>
+<script src="src/core/noise.js"></script>
+<script src="src/core/mesh.js"></script>
+<script src="src/core/textures.js"></script>
+<script src="src/core/shaders.js"></script>
+<script src="src/core/weather.js"></script>
+<script src="src/core/renderer.js"></script>
+<!-- world -->
+<script src="src/world/def.js"></script>
+<script src="src/world/terrain.js"></script>
+<script src="src/world/roads.js"></script>
+<script src="src/world/props.js"></script>
+<script src="src/world/town.js"></script>
+<script src="src/world/places.js"></script>
+<script src="src/world/world.js"></script>
+<!-- cars -->
+<script src="src/cars/cars.js"></script>
+<script src="src/cars/mods.js"></script>
+<script src="mods/manifest.js"></script>
+<script src="src/cars/vehicle.js"></script>
+<!-- game -->
+<script src="src/game/save.js"></script>
+<script src="src/game/safe.js"></script>
+<script src="src/game/audio.js"></script>
+<script src="src/game/particles.js"></script>
+<script src="src/game/input.js"></script>
+<script src="src/net/config.js"></script>
+<script src="src/net/net.js"></script>
+<!-- ui (drawn on canvas, no DOM menus) -->
+<script src="src/ui/ui.js"></script>
+<script src="src/ui/keyboard.js"></script>
+<script src="src/ui/hud.js"></script>
+<script src="src/ui/screens.js"></script>
+<script src="src/game/game.js"></script>
+<script src="src/game/modes.js"></script>
+<script src="src/game/events.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
